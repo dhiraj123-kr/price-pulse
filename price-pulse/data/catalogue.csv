@@ -1,0 +1,41 @@
+sku,product,name,category,pack_qty,unit,cost,price,stock
+GL001,Almonds,Almonds 250 g,Dry Fruits,250,g,148.3,243,92
+GL002,Almonds,Almonds 500 g,Dry Fruits,500,g,285.0,580,155
+GL003,Cashews,Cashews 250 g,Dry Fruits,250,g,173.5,275,158
+GL004,Cashews,Cashews 500 g,Dry Fruits,500,g,361.8,567,78
+GL005,Walnut Kernels,Walnut Kernels 250 g,Dry Fruits,250,g,240.0,252,64
+GL006,Walnut Kernels,Walnut Kernels 500 g,Dry Fruits,500,g,403.5,606,59
+GL007,Raisins,Raisins 250 g,Dry Fruits,250,g,73.2,110,138
+GL008,Raisins,Raisins 500 g,Dry Fruits,500,g,143.7,230,113
+GL009,Quinoa,Quinoa 500 g,Grains,500,g,100.2,140,53
+GL010,Quinoa,Quinoa 1 kg,Grains,1000,g,162.4,285,196
+GL011,Brown Rice,Brown Rice 1 kg,Grains,1000,g,54.0,110,177
+GL012,Brown Rice,Brown Rice 5 kg,Grains,5000,g,259.4,466,48
+GL013,Rolled Oats,Rolled Oats 500 g,Grains,500,g,46.1,68,39
+GL014,Rolled Oats,Rolled Oats 1 kg,Grains,1000,g,112.0,118,96
+GL015,Chia Seeds,Chia Seeds 250 g,Seeds,250,g,93.6,142,21
+GL016,Chia Seeds,Chia Seeds 500 g,Seeds,500,g,161.3,284,154
+GL017,Flax Seeds,Flax Seeds 250 g,Seeds,250,g,37.5,56,53
+GL018,Flax Seeds,Flax Seeds 500 g,Seeds,500,g,73.3,112,42
+GL019,Pumpkin Seeds,Pumpkin Seeds 200 g,Seeds,200,g,88.4,139,16
+GL020,Pumpkin Seeds,Pumpkin Seeds 500 g,Seeds,500,g,222.6,343,194
+GL021,Coconut Oil,Coconut Oil 500 ml,Oils,500,ml,180.0,366,63
+GL022,Coconut Oil,Coconut Oil 1 L,Oils,1000,ml,377.2,588,149
+GL023,Olive Oil,Olive Oil 500 ml,Oils,500,ml,385.3,590,113
+GL024,Olive Oil,Olive Oil 1 L,Oils,1000,ml,821.2,1213,87
+GL025,Mustard Oil,Mustard Oil 500 ml,Oils,500,ml,74.4,123,140
+GL026,Mustard Oil,Mustard Oil 1 L,Oils,1000,ml,200.0,210,174
+GL027,Honey,Honey 250 g,Sweeteners,250,g,61.8,102,52
+GL028,Honey,Honey 500 g,Sweeteners,500,g,129.6,207,10
+GL029,Jaggery Powder,Jaggery Powder 500 g,Sweeteners,500,g,37.8,60,154
+GL030,Jaggery Powder,Jaggery Powder 1 kg,Sweeteners,1000,g,74.7,122,20
+GL031,Green Tea,Green Tea 100 g,Beverages,100,g,42.0,85,106
+GL032,Green Tea,Green Tea 250 g,Beverages,250,g,109.9,177,154
+GL033,Masala Chai,Masala Chai 250 g,Beverages,250,g,50.9,86,76
+GL034,Masala Chai,Masala Chai 500 g,Beverages,500,g,118.3,171,84
+GL035,Peanut Butter,Peanut Butter 340 g,Spreads,340,g,77.0,132,139
+GL036,Peanut Butter,Peanut Butter 500 g,Spreads,500,g,105.4,191,84
+GL037,Apple Cider Vinegar,Apple Cider Vinegar 500 ml,Pantry,500,ml,120.0,126,77
+GL038,Apple Cider Vinegar,Apple Cider Vinegar 750 ml,Pantry,750,ml,133.0,230,41
+GL039,Moringa Powder,Moringa Powder 100 g,Superfoods,100,g,34.7,54,99
+GL040,Moringa Powder,Moringa Powder 200 g,Superfoods,200,g,72.7,111,36

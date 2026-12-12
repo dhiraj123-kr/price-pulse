@@ -1,0 +1,150 @@
+competitor,listing_name,category,price,collected_on,source,true_product
+FreshBasket,Almonds - 250 g | FreshBasket,Dry Fruits,241,2026-12-07,synthetic-demo (fictional),Almonds
+BioBazaar,BioBazaar Almonds 250 g,Dry Fruits,234,2026-12-05,synthetic-demo (fictional),Almonds
+NatureNest,NatureNest Premium Almonds (Organic) 125 g,Dry Fruits,122,2026-12-07,synthetic-demo (fictional),Almonds
+DesiHarvest,DesiHarvest Almonds 500 g,Dry Fruits,493,2026-12-04,synthetic-demo (fictional),Almonds
+BioBazaar,BioBazaar Premium Almonds (Organic) 500 g,Dry Fruits,484,2026-12-04,synthetic-demo (fictional),Almonds
+FreshBasket,Almonds - 500 g | FreshBasket,Dry Fruits,480,2026-12-03,synthetic-demo (fictional),Almonds
+NatureNest,Almonds - 2 x 250 g | NatureNest,Dry Fruits,491,2026-12-03,synthetic-demo (fictional),Almonds
+DesiHarvest,DesiHarvest Almonds 500 g,Dry Fruits,483,2026-12-06,synthetic-demo (fictional),Almonds
+NatureNest,NatureNest Premium Cashews (Organic) 250 g,Dry Fruits,269,2026-10-23,synthetic-demo (fictional),Cashews
+FreshBasket,FreshBasket Premium Cashews (Organic) 500 g,Dry Fruits,554,2026-12-10,synthetic-demo (fictional),Cashews
+BioBazaar,BioBazaar Cashews 2 x 250 g,Dry Fruits,493,2026-12-10,synthetic-demo (fictional),Cashews
+DesiHarvest,DesiHarvest Cashews 250 g,Dry Fruits,280,2026-12-12,synthetic-demo (fictional),Cashews
+BioBazaar,BioBazaar Cashews 2 x 500 g,Dry Fruits,1073,2026-12-04,synthetic-demo (fictional),Cashews
+FreshBasket,FreshBasket Premium Cashews (Organic) 500 g,Dry Fruits,571,2026-12-02,synthetic-demo (fictional),Cashews
+DesiHarvest,Cashews - 1 kg | DesiHarvest,Dry Fruits,1088,2026-10-23,synthetic-demo (fictional),Cashews
+FreshBasket,FreshBasket Premium Walnut Kernels (Organic) 250 g,Dry Fruits,301,2026-12-12,synthetic-demo (fictional),Walnut Kernels
+NatureNest,NatureNest Walnut Kernels 125 g,Dry Fruits,152,2026-12-11,synthetic-demo (fictional),Walnut Kernels
+DesiHarvest,Walnut Kernels - 125 g | DesiHarvest,Dry Fruits,155,2026-12-09,synthetic-demo (fictional),Walnut Kernels
+BioBazaar,BioBazaar Premium Walnut Kernels (Organic) 500 g,Dry Fruits,580,2026-12-11,synthetic-demo (fictional),Walnut Kernels
+NatureNest,NatureNest Walnut Kernels 1 kg,Dry Fruits,1138,2026-12-05,synthetic-demo (fictional),Walnut Kernels
+DesiHarvest,DesiHarvest Walnut Kernels 500 g,Dry Fruits,634,2026-10-23,synthetic-demo (fictional),Walnut Kernels
+BioBazaar,BioBazaar Premium Walnut Kernels (Organic) 2 x 250 g,Dry Fruits,638,2026-12-11,synthetic-demo (fictional),Walnut Kernels
+NatureNest,Raisins - 250 g | NatureNest,Dry Fruits,125,2026-12-07,synthetic-demo (fictional),Raisins
+DesiHarvest,DesiHarvest Raisins 250 g,Dry Fruits,121,2026-12-02,synthetic-demo (fictional),Raisins
+BioBazaar,BioBazaar Premium Raisins (Organic) 250 g,Dry Fruits,113,2026-12-12,synthetic-demo (fictional),Raisins
+BioBazaar,Raisins - 2 x 250 g | BioBazaar,Dry Fruits,216,2026-10-23,synthetic-demo (fictional),Raisins
+NatureNest,NatureNest Premium Raisins (Organic) 2 x 500 g,Dry Fruits,431,2026-12-11,synthetic-demo (fictional),Raisins
+FreshBasket,Raisins - 500 g | FreshBasket,Dry Fruits,221,2026-12-02,synthetic-demo (fictional),Raisins
+DesiHarvest,DesiHarvest Quinoa 250 g,Grains,65,2026-12-03,synthetic-demo (fictional),Quinoa
+FreshBasket,FreshBasket Quinoa 500 g,Grains,139,2026-12-06,synthetic-demo (fictional),Quinoa
+BioBazaar,BioBazaar Premium Quinoa (Organic) 500 g,Grains,139,2026-12-12,synthetic-demo (fictional),Quinoa
+NatureNest,Quinoa - 500 g | NatureNest,Grains,150,2026-12-08,synthetic-demo (fictional),Quinoa
+FreshBasket,FreshBasket Premium Quinoa (Organic) 2 kg,Grains,525,2026-12-06,synthetic-demo (fictional),Quinoa
+BioBazaar,Quinoa - 500 g | BioBazaar,Grains,138,2026-12-09,synthetic-demo (fictional),Quinoa
+DesiHarvest,DesiHarvest Premium Brown Rice (Organic) 1 kg,Grains,92,2026-12-02,synthetic-demo (fictional),Brown Rice
+NatureNest,NatureNest Premium Brown Rice (Organic) 1 kg,Grains,94,2026-12-12,synthetic-demo (fictional),Brown Rice
+BioBazaar,BioBazaar Brown Rice 1 kg,Grains,96,2026-12-08,synthetic-demo (fictional),Brown Rice
+FreshBasket,FreshBasket Premium Brown Rice (Organic) 1 kg,Grains,93,2026-12-07,synthetic-demo (fictional),Brown Rice
+DesiHarvest,Brown Rice - 2.5 kg | DesiHarvest,Grains,203,2026-12-09,synthetic-demo (fictional),Brown Rice
+NatureNest,NatureNest Premium Brown Rice (Organic) 10 kg,Grains,879,2026-12-10,synthetic-demo (fictional),Brown Rice
+FreshBasket,FreshBasket Brown Rice 10 kg,Grains,862,2026-12-04,synthetic-demo (fictional),Brown Rice
+BioBazaar,BioBazaar Rolled Oats 250 g,Grains,35,2026-12-06,synthetic-demo (fictional),Rolled Oats
+NatureNest,NatureNest Premium Rolled Oats (Organic) 250 g,Grains,35,2026-12-12,synthetic-demo (fictional),Rolled Oats
+FreshBasket,FreshBasket Rolled Oats 1 kg,Grains,122,2026-12-08,synthetic-demo (fictional),Rolled Oats
+DesiHarvest,Rolled Oats - 1 kg | DesiHarvest,Grains,139,2026-12-11,synthetic-demo (fictional),Rolled Oats
+BioBazaar,BioBazaar Premium Rolled Oats (Organic) 500 g,Grains,72,2026-12-07,synthetic-demo (fictional),Rolled Oats
+DesiHarvest,DesiHarvest Rolled Oats 1 kg,Grains,145,2026-12-02,synthetic-demo (fictional),Rolled Oats
+NatureNest,Rolled Oats - 1 kg | NatureNest,Grains,136,2026-12-12,synthetic-demo (fictional),Rolled Oats
+FreshBasket,Rolled Oats - 2 x 250 g | FreshBasket,Grains,71,2026-12-09,synthetic-demo (fictional),Rolled Oats
+DesiHarvest,DesiHarvest Premium Chia Seeds (Organic) 250 g,Seeds,130,2026-12-09,synthetic-demo (fictional),Chia Seeds
+FreshBasket,Chia Seeds - 250 g | FreshBasket,Seeds,145,2026-12-06,synthetic-demo (fictional),Chia Seeds
+NatureNest,NatureNest Chia Seeds 125 g,Seeds,68,2026-12-10,synthetic-demo (fictional),Chia Seeds
+BioBazaar,BioBazaar Chia Seeds 500 g,Seeds,274,2026-12-06,synthetic-demo (fictional),Chia Seeds
+BioBazaar,BioBazaar Premium Chia Seeds (Organic) 500 g,Seeds,283,2026-12-12,synthetic-demo (fictional),Chia Seeds
+FreshBasket,Chia Seeds - 500 g | FreshBasket,Seeds,277,2026-12-12,synthetic-demo (fictional),Chia Seeds
+DesiHarvest,Chia Seeds - 500 g | DesiHarvest,Seeds,282,2026-12-10,synthetic-demo (fictional),Chia Seeds
+NatureNest,NatureNest Premium Flax Seeds (Organic) 250 g,Seeds,54,2026-12-05,synthetic-demo (fictional),Flax Seeds
+FreshBasket,Flax Seeds - 2 x 125 g | FreshBasket,Seeds,54,2026-12-03,synthetic-demo (fictional),Flax Seeds
+DesiHarvest,Flax Seeds - 500 g | DesiHarvest,Seeds,103,2026-12-02,synthetic-demo (fictional),Flax Seeds
+BioBazaar,Flax Seeds - 500 g | BioBazaar,Seeds,106,2026-12-07,synthetic-demo (fictional),Flax Seeds
+NatureNest,Flax Seeds - 1 kg | NatureNest,Seeds,203,2026-12-04,synthetic-demo (fictional),Flax Seeds
+DesiHarvest,Flax Seeds - 1 kg | DesiHarvest,Seeds,218,2026-12-07,synthetic-demo (fictional),Flax Seeds
+BioBazaar,BioBazaar Flax Seeds 500 g,Seeds,115,2026-12-09,synthetic-demo (fictional),Flax Seeds
+DesiHarvest,DesiHarvest Premium Pumpkin Seeds (Organic) 100 g,Seeds,70,2026-12-03,synthetic-demo (fictional),Pumpkin Seeds
+NatureNest,Pumpkin Seeds - 2 x 200 g | NatureNest,Seeds,274,2026-12-05,synthetic-demo (fictional),Pumpkin Seeds
+FreshBasket,Pumpkin Seeds - 400 g | FreshBasket,Seeds,280,2026-12-10,synthetic-demo (fictional),Pumpkin Seeds
+BioBazaar,BioBazaar Premium Pumpkin Seeds (Organic) 200 g,Seeds,142,2026-12-04,synthetic-demo (fictional),Pumpkin Seeds
+DesiHarvest,DesiHarvest Pumpkin Seeds 500 g,Seeds,363,2026-12-08,synthetic-demo (fictional),Pumpkin Seeds
+FreshBasket,Pumpkin Seeds - 1 kg | FreshBasket,Seeds,664,2026-10-23,synthetic-demo (fictional),Pumpkin Seeds
+NatureNest,NatureNest Pumpkin Seeds 500 g,Seeds,317,2026-12-10,synthetic-demo (fictional),Pumpkin Seeds
+BioBazaar,BioBazaar Premium Pumpkin Seeds (Organic) 2 x 125 g,Seeds,180,2026-12-04,synthetic-demo (fictional),Pumpkin Seeds
+NatureNest,NatureNest Coconut Oil 2 x 125 ml,Oils,157,2026-12-12,synthetic-demo (fictional),Coconut Oil
+BioBazaar,BioBazaar Premium Coconut Oil (Organic) 500 ml,Oils,295,2026-12-07,synthetic-demo (fictional),Coconut Oil
+FreshBasket,FreshBasket Premium Coconut Oil (Organic) 500 ml,Oils,292,2026-12-09,synthetic-demo (fictional),Coconut Oil
+DesiHarvest,DesiHarvest Premium Coconut Oil (Organic) 250 ml,Oils,147,2026-12-12,synthetic-demo (fictional),Coconut Oil
+BioBazaar,Coconut Oil - 500 ml | BioBazaar,Oils,303,2026-12-04,synthetic-demo (fictional),Coconut Oil
+NatureNest,NatureNest Premium Coconut Oil (Organic) 2 L,Oils,1170,2026-12-12,synthetic-demo (fictional),Coconut Oil
+FreshBasket,FreshBasket Coconut Oil 2 x 500 ml,Oils,604,2026-12-08,synthetic-demo (fictional),Coconut Oil
+BioBazaar,BioBazaar Olive Oil 250 ml,Oils,293,2026-12-09,synthetic-demo (fictional),Olive Oil
+DesiHarvest,DesiHarvest Premium Olive Oil (Organic) 250 ml,Oils,310,2026-12-10,synthetic-demo (fictional),Olive Oil
+NatureNest,NatureNest Premium Olive Oil (Organic) 500 ml,Oils,549,2026-12-06,synthetic-demo (fictional),Olive Oil
+BioBazaar,Olive Oil - 2 L | BioBazaar,Oils,2248,2026-12-12,synthetic-demo (fictional),Olive Oil
+FreshBasket,FreshBasket Premium Olive Oil (Organic) 500 ml,Oils,638,2026-12-12,synthetic-demo (fictional),Olive Oil
+DesiHarvest,DesiHarvest Olive Oil 500 ml,Oils,598,2026-12-11,synthetic-demo (fictional),Olive Oil
+NatureNest,Mustard Oil - 1 L | NatureNest,Oils,252,2026-12-12,synthetic-demo (fictional),Mustard Oil
+FreshBasket,FreshBasket Mustard Oil 250 ml,Oils,66,2026-12-10,synthetic-demo (fictional),Mustard Oil
+BioBazaar,BioBazaar Premium Mustard Oil (Organic) 2 x 250 ml,Oils,123,2026-12-11,synthetic-demo (fictional),Mustard Oil
+NatureNest,NatureNest Mustard Oil 2 L,Oils,511,2026-12-07,synthetic-demo (fictional),Mustard Oil
+BioBazaar,BioBazaar Premium Mustard Oil (Organic) 2 x 500 ml,Oils,262,2026-12-04,synthetic-demo (fictional),Mustard Oil
+FreshBasket,Mustard Oil - 1 L | FreshBasket,Oils,233,2026-12-11,synthetic-demo (fictional),Mustard Oil
+DesiHarvest,DesiHarvest Mustard Oil 2 L,Oils,475,2026-12-10,synthetic-demo (fictional),Mustard Oil
+DesiHarvest,DesiHarvest Honey 125 g,Sweeteners,52,2026-12-12,synthetic-demo (fictional),Honey
+FreshBasket,Honey - 125 g | FreshBasket,Sweeteners,51,2026-12-11,synthetic-demo (fictional),Honey
+NatureNest,Honey - 500 g | NatureNest,Sweeteners,181,2026-12-06,synthetic-demo (fictional),Honey
+BioBazaar,BioBazaar Honey 1 kg,Sweeteners,386,2026-12-04,synthetic-demo (fictional),Honey
+DesiHarvest,DesiHarvest Premium Honey (Organic) 500 g,Sweeteners,196,2026-12-08,synthetic-demo (fictional),Honey
+FreshBasket,FreshBasket Premium Honey (Organic) 500 g,Sweeteners,210,2026-12-03,synthetic-demo (fictional),Honey
+BioBazaar,BioBazaar Jaggery Powder 500 g,Sweeteners,61,2026-12-03,synthetic-demo (fictional),Jaggery Powder
+FreshBasket,FreshBasket Jaggery Powder 500 g,Sweeteners,64,2026-10-23,synthetic-demo (fictional),Jaggery Powder
+DesiHarvest,Jaggery Powder - 1 kg | DesiHarvest,Sweeteners,110,2026-12-09,synthetic-demo (fictional),Jaggery Powder
+NatureNest,NatureNest Jaggery Powder 1 kg,Sweeteners,114,2026-12-06,synthetic-demo (fictional),Jaggery Powder
+BioBazaar,Jaggery Powder - 1 kg | BioBazaar,Sweeteners,124,2026-12-06,synthetic-demo (fictional),Jaggery Powder
+DesiHarvest,Jaggery Powder - 2 x 1 kg | DesiHarvest,Sweeteners,214,2026-12-11,synthetic-demo (fictional),Jaggery Powder
+NatureNest,NatureNest Premium Jaggery Powder (Organic) 1 kg,Sweeteners,123,2026-12-04,synthetic-demo (fictional),Jaggery Powder
+DesiHarvest,DesiHarvest Premium Green Tea (Organic) 200 g,Beverages,139,2026-12-10,synthetic-demo (fictional),Green Tea
+FreshBasket,FreshBasket Green Tea 200 g,Beverages,132,2026-12-03,synthetic-demo (fictional),Green Tea
+BioBazaar,BioBazaar Green Tea 50 g,Beverages,34,2026-12-07,synthetic-demo (fictional),Green Tea
+NatureNest,NatureNest Green Tea 50 g,Beverages,36,2026-12-05,synthetic-demo (fictional),Green Tea
+BioBazaar,Green Tea - 125 g | BioBazaar,Beverages,85,2026-12-11,synthetic-demo (fictional),Green Tea
+FreshBasket,FreshBasket Green Tea 250 g,Beverages,169,2026-12-11,synthetic-demo (fictional),Green Tea
+DesiHarvest,DesiHarvest Premium Green Tea (Organic) 125 g,Beverages,87,2026-10-23,synthetic-demo (fictional),Green Tea
+NatureNest,NatureNest Premium Green Tea (Organic) 500 g,Beverages,345,2026-12-12,synthetic-demo (fictional),Green Tea
+FreshBasket,FreshBasket Masala Chai 125 g,Beverages,44,2026-12-11,synthetic-demo (fictional),Masala Chai
+NatureNest,NatureNest Premium Masala Chai (Organic) 250 g,Beverages,89,2026-12-04,synthetic-demo (fictional),Masala Chai
+DesiHarvest,DesiHarvest Masala Chai 125 g,Beverages,43,2026-12-06,synthetic-demo (fictional),Masala Chai
+NatureNest,NatureNest Masala Chai 500 g,Beverages,153,2026-12-10,synthetic-demo (fictional),Masala Chai
+FreshBasket,Masala Chai - 1 kg | FreshBasket,Beverages,349,2026-12-03,synthetic-demo (fictional),Masala Chai
+BioBazaar,BioBazaar Masala Chai 500 g,Beverages,190,2026-12-11,synthetic-demo (fictional),Masala Chai
+DesiHarvest,DesiHarvest Premium Masala Chai (Organic) 500 g,Beverages,170,2026-12-11,synthetic-demo (fictional),Masala Chai
+NatureNest,NatureNest Premium Peanut Butter (Organic) 680 g,Spreads,248,2026-12-03,synthetic-demo (fictional),Peanut Butter
+DesiHarvest,DesiHarvest Peanut Butter 340 g,Spreads,127,2026-12-12,synthetic-demo (fictional),Peanut Butter
+BioBazaar,BioBazaar Premium Peanut Butter (Organic) 340 g,Spreads,123,2026-12-05,synthetic-demo (fictional),Peanut Butter
+FreshBasket,Peanut Butter - 340 g | FreshBasket,Spreads,135,2026-12-07,synthetic-demo (fictional),Peanut Butter
+DesiHarvest,Peanut Butter - 1 kg | DesiHarvest,Spreads,363,2026-12-05,synthetic-demo (fictional),Peanut Butter
+NatureNest,NatureNest Peanut Butter 1 kg,Spreads,373,2026-12-06,synthetic-demo (fictional),Peanut Butter
+BioBazaar,BioBazaar Peanut Butter 1 kg,Spreads,356,2026-12-09,synthetic-demo (fictional),Peanut Butter
+NatureNest,Apple Cider Vinegar - 500 ml | NatureNest,Pantry,146,2026-12-07,synthetic-demo (fictional),Apple Cider Vinegar
+FreshBasket,Apple Cider Vinegar - 2 x 250 ml | FreshBasket,Pantry,152,2026-12-04,synthetic-demo (fictional),Apple Cider Vinegar
+DesiHarvest,DesiHarvest Apple Cider Vinegar 2 x 250 ml,Pantry,156,2026-12-11,synthetic-demo (fictional),Apple Cider Vinegar
+BioBazaar,Apple Cider Vinegar - 250 ml | BioBazaar,Pantry,78,2026-12-06,synthetic-demo (fictional),Apple Cider Vinegar
+BioBazaar,BioBazaar Apple Cider Vinegar 375 ml,Pantry,109,2026-10-23,synthetic-demo (fictional),Apple Cider Vinegar
+FreshBasket,Apple Cider Vinegar - 750 ml | FreshBasket,Pantry,236,2026-12-11,synthetic-demo (fictional),Apple Cider Vinegar
+NatureNest,Apple Cider Vinegar - 750 ml | NatureNest,Pantry,231,2026-12-10,synthetic-demo (fictional),Apple Cider Vinegar
+DesiHarvest,DesiHarvest Premium Apple Cider Vinegar (Organic) 750 ml,Pantry,218,2026-12-06,synthetic-demo (fictional),Apple Cider Vinegar
+NatureNest,NatureNest Moringa Powder 50 g,Superfoods,28,2026-12-12,synthetic-demo (fictional),Moringa Powder
+FreshBasket,FreshBasket Premium Moringa Powder (Organic) 100 g,Superfoods,58,2026-12-04,synthetic-demo (fictional),Moringa Powder
+BioBazaar,Moringa Powder - 2 x 100 g | BioBazaar,Superfoods,105,2026-12-10,synthetic-demo (fictional),Moringa Powder
+DesiHarvest,Moringa Powder - 2 x 100 g | DesiHarvest,Superfoods,105,2026-12-08,synthetic-demo (fictional),Moringa Powder
+BioBazaar,BioBazaar Moringa Powder 2 x 100 g,Superfoods,111,2026-12-03,synthetic-demo (fictional),Moringa Powder
+DesiHarvest,DesiHarvest Premium Moringa Powder (Organic) 100 g,Superfoods,56,2026-12-08,synthetic-demo (fictional),Moringa Powder
+FreshBasket,FreshBasket Premium Moringa Powder (Organic) 400 g,Superfoods,223,2026-12-02,synthetic-demo (fictional),Moringa Powder
+NatureNest,Almond Milk 1 L,Beverages,357,2026-12-12,synthetic-demo (fictional),
+DesiHarvest,Peanut Chikki 250 g,Snacks,196,2026-12-12,synthetic-demo (fictional),
+BioBazaar,Almond Butter 340 g,Spreads,349,2026-12-12,synthetic-demo (fictional),
+DesiHarvest,Coconut Water 500 ml,Beverages,180,2026-12-12,synthetic-demo (fictional),
+FreshBasket,Gift Box Dry Fruits 500 g,Dry Fruits,388,2026-12-12,synthetic-demo (fictional),
+BioBazaar,Cashew Almonds Mix 250 g,Dry Fruits,87,2026-12-12,synthetic-demo (fictional),
+FreshBasket,Basmati Rice 1 kg,Grains,278,2026-12-12,synthetic-demo (fictional),
+BioBazaar,Walnut Oil 250 ml,Oils,115,2026-12-12,synthetic-demo (fictional),
